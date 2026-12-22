@@ -229,11 +229,11 @@
 
     <div class="hero" id="home">
       <div>
-        <div class="eyebrow">Civil Engineering Student · Tiruchirappalli, India</div>
+        <div class="eyebrow">Civil Engineering Student · Rasipuram, Namakkal</div>
         <h1>Kishore <span class="gradient-text">G</span></h1>
         <p>
-          Final-year B.E. Civil Engineering student interested in structural analysis,
-          sustainable construction, and practical site experience.
+          Final-year B.E. Civil Engineering Student interested in structural analysis,
+          sustainable construction, Designing & Detailing .
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore my work</a>
@@ -261,7 +261,7 @@
         I’m a Civil Engineering student passionate about structural analysis,
         sustainable construction, and practical site experience. I enjoy solving
         real-world problems, learning new software tools, and collaborating on
-        multidisciplinary teams.
+        multidisciplinary teams & with hands-on experience across AutoCAD, Revit, and ArchiCAD, having modeled projects from residential layouts to G+6 commercial buildings. Proficient in Microsoft Office Suite for technical documentation and data analysis
       </p>
     </section>
 
